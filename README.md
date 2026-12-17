@@ -1,1 +1,2 @@
-# platforma-elearning-colaborativ
+# platforma-elearning-colaborativ 
+Modificat de Florin
